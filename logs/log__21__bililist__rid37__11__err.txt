@@ -1,0 +1,53 @@
+2024-07-14 15:31:52 [scrapy.core.scraper] ERROR: Spider error processing <GET https://api.bilibili.com/x/web-interface/newlist?rid=37&type=0&ps=100&pn=492> (referer: https://api.bilibili.com/x/web-interface/newlist?rid=37&type=0&ps=100&pn=491)
+Traceback (most recent call last):
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/utils/defer.py", line 279, in iter_errback
+    yield next(it)
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/utils/python.py", line 350, in __next__
+    return next(self.data)
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/utils/python.py", line 350, in __next__
+    return next(self.data)
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/core/spidermw.py", line 106, in process_sync
+    for r in iterable:
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/spidermiddlewares/referer.py", line 352, in <genexpr>
+    return (self._set_referer(r, response) for r in result or ())
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/core/spidermw.py", line 106, in process_sync
+    for r in iterable:
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/spidermiddlewares/urllength.py", line 27, in <genexpr>
+    return (r for r in result or () if self._filter(r, spider))
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/core/spidermw.py", line 106, in process_sync
+    for r in iterable:
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/spidermiddlewares/depth.py", line 31, in <genexpr>
+    return (r for r in result or () if self._filter(r, response, spider))
+  File "/home/user/anaconda3/envs/vdigiman/lib/python3.10/site-packages/scrapy/core/spidermw.py", line 106, in process_sync
+    for r in iterable:
+  File "/home/user/lk/proj/mypj/longicorn/projects/bilibili/bilibili/spiders/bililist.py", line 75, in parse
+    cid = i['cid']
+KeyError: 'cid'
+2024-07-14 15:31:52 [scrapy.core.engine] INFO: Closing spider (finished)
+2024-07-14 15:31:52 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 160616,
+ 'downloader/request_count': 492,
+ 'downloader/request_method_count/GET': 492,
+ 'downloader/response_bytes': 8085646,
+ 'downloader/response_count': 492,
+ 'downloader/response_status_count/200': 492,
+ 'elapsed_time_seconds': 145.24993,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2024, 7, 14, 7, 31, 52, 459650, tzinfo=datetime.timezone.utc),
+ 'httpcompression/response_bytes': 32801671,
+ 'httpcompression/response_count': 492,
+ 'item_scraped_count': 24579,
+ 'log_count/DEBUG': 25074,
+ 'log_count/ERROR': 1,
+ 'log_count/INFO': 12,
+ 'memusage/max': 69664768,
+ 'memusage/startup': 64225280,
+ 'request_depth_max': 491,
+ 'response_received_count': 492,
+ 'scheduler/dequeued': 492,
+ 'scheduler/dequeued/memory': 492,
+ 'scheduler/enqueued': 492,
+ 'scheduler/enqueued/memory': 492,
+ 'spider_exceptions/KeyError': 1,
+ 'start_time': datetime.datetime(2024, 7, 14, 7, 29, 27, 209720, tzinfo=datetime.timezone.utc)}
+2024-07-14 15:31:52 [scrapy.core.engine] INFO: Spider closed (finished)

@@ -1,0 +1,2 @@
+weights/pretrain_TalkSet.model filter=lfs diff=lfs merge=lfs -text
+weights/sfd_face.pth filter=lfs diff=lfs merge=lfs -text

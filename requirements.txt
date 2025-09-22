@@ -1,0 +1,12 @@
+
+# for downloader
+requests
+qrcode
+Pillow
+
+
+# for bilibili spider
+scrapy
+pymongo
+pymysql
+redis
